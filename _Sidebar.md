@@ -17,7 +17,7 @@
 * [[Golang API References|Golang-API-References]](TODO)
 
 **Coding Styles**
-* [[Wiki Style|Wiki-Styles]]([[cn|Wiki-Styles-cn]])
+* [[Wiki Style|Wiki-Style]]([[cn|Wiki-Style-cn]])
 * [[README Template|README-Template]]
 * [[HACKING Template|HACKING-Template]](TODO)
 * [[Golang Styles]](TODO)
