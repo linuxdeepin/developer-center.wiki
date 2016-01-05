@@ -11,4 +11,4 @@
 5. 一般来说，若商标名称全部小写，在文档中出现时一般首字母大写[1]，所以
    应该总是使用 *Deepin* 而不是 *deepin*
 
-[1] https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Trademarks#Trademarks_that_begin_with_a_lowercase_letter
+[1] [[https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Trademarks#Trademarks_that_begin_with_a_lowercase_letter][Trademarks#Trademarks_that_begin_with_a_lowercase_letter]]
