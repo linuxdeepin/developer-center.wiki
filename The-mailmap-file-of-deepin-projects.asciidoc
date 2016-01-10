@@ -31,4 +31,6 @@ Zhang Yueqian <nohappiness@gmail.com>
 
 electricface <songwentai@linuxdeepin.com>
 
+Xu Fasheng <fasheng.xu@gmail.com>
+
 others <transifex@linuxdeepin.com>
