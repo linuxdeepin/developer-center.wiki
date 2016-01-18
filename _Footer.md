@@ -1,9 +1,12 @@
-Welcome to join the Deepin community.
+Welcome to join the Deepin developer community. You could talk about even
+everything in the following channels:
 
-* Official forum: http://en.bbs.deepin.org
+* [Github developer center](https://github.com/linuxdeepin/developer-center/issues)(recommended)
+
+* [IRC #deepin channel](http://webchat.freenode.net/?channels=deepin)(recommended)
+
+* [Official forum](http://en.bbs.deepin.org)
 
 * Google groups: [deepin-users](https://groups.google.com/forum/#!forum/deepinusers), [deepin-developers](https://groups.google.com/forum/#!forum/deepin-developers)
 
-* IRC: [#deepin](http://webchat.freenode.net/?channels=deepin)
-
-* Gitter: [linuxdeepin](https://gitter.im/orgs/linuxdeepin/rooms)
+* [Gitter linuxdeepin](https://gitter.im/orgs/linuxdeepin/rooms)
