@@ -1,3 +1,3 @@
-[[简体中文|Home.md]]
+[[简体中文|Home]]
 
-[[English|Home-en.md]]
+[[English|Home-en]]
