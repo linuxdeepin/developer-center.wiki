@@ -1,0 +1,18 @@
+#+TITLE: Wiki Style
+
+1. All the document formats that supported by Github is allowed, such
+   as Markdown and Org
+2. The wiki pages will be classified, so make sure the new page link
+   exists under a category in *Home.md*
+3. Use Chinese as the default language in document, but the file name
+   should always are English, the first character should be
+   capitalize, and dashes(-) are necessary between words. If is a
+   translated page, just append the abbreviation of the language to as
+   a suffix for the original file name, such as *Wiki-Style-en.org*
+4. The style of paragraph title should begin from *H2*, and keep an
+   empty line after it.
+5. Generally, for a trademark that begin with a lowercase letter, just
+   always capitalize it in the document[1]. So we should use *Deepin*
+   instead of *deepin*
+
+[1] [[https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Trademarks#Trademarks_that_begin_with_a_lowercase_letter][Trademarks#Trademarks_that_begin_with_a_lowercase_letter]]
