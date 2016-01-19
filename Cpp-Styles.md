@@ -151,3 +151,15 @@ size_t RestClient::readCallback(void *data, size_t size, size_t nmemb,
 typedef void (*DActionPoint)(DAction * action, DValue * value);
 ```
 
+#Name Space
+```
+namespace YourNameSpace {
+inline namespace Action {
+  void DoSomething();
+}
+}
+```
+
+```
+using namespace YourNameSpace;
+```
