@@ -2,7 +2,7 @@
 
 ** Introduction
 
-   We'd love for you to contribute changes and make deepin even
+   We'd like to invite you to contribute changes and make deepin even
    better than it is today! Here are the guidelines we'd like you
    to follow.
 
