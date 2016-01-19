@@ -79,3 +79,8 @@ size_t RestClient::readCallback(void *data, size_t size, size_t nmemb,
   return copy_size;
 }
 ```
+
+#Typedef
+```
+typedef void (*DActionPoint)(DAction * action, DValue * value);
+```
