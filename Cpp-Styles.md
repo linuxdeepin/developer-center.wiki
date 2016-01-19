@@ -18,7 +18,10 @@ filename.h file
 #include <systemPath/file.h>
 ```
 
-#class header files should have #define <_CLASSNAME_>_H
+#Class header
+Class header files should have 
+```
+#define <_CLASSNAME_>_H ```
 ```
 #ifndef CLASSNAME_H
 #define CLASSNAME_H
