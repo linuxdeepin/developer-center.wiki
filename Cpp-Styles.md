@@ -14,10 +14,10 @@ public:
     void selectDatabase(QString className, QString functionName);
     QByteArray getLowlevelSymbol(QString className, QString functionName);
 
-    int epoll_listening_fd;
-    int epoll_connections_fd;
-    int listening_fd;
-    int number_of_requests;
+    int m_epollListeningFd;
+    int m_epollConnectionsFd;
+    int m_listeningFd;
+    int m_numberOfRequests;
 
 };
 ```
@@ -56,8 +56,8 @@ class DColor : public DValue, public QColor
 #Struct:
 ```
 struct DThreadData{
-    long thread_id;
-    DActionServer * ptr;
+    long m_threadId;
+    DActionServer * m_ptr;
 
 };
 
