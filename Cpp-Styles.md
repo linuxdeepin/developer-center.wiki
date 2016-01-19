@@ -61,7 +61,7 @@ std::cout << [](int i) -> int { return std::abs(i); } (-2016);
  *
  * @return (size * nmemb)
  */
-size_t RestClient::read_callback(void *data, size_t size, size_t nmemb,
+size_t RestClient::readCallback(void *data, size_t size, size_t nmemb,
                             void *userdata)
 {
   /** get upload struct */
