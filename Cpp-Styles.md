@@ -35,6 +35,8 @@ Class header files should have
 ```
 class DActionServer
 {
+
+
 public:
     DActionServer();
     int run(int port, char* argv[]);
@@ -45,6 +47,7 @@ public:
     void selectDatabase(QString className, QString functionName);
     QByteArray getLowlevelSymbol(QString className, QString functionName);
 
+     //Class Member
     int m_epollListeningFd;
     int m_epollConnectionsFd;
     int m_listeningFd;
