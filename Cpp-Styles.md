@@ -21,6 +21,12 @@ public:
 
 };
 ```
+
+#class inheritance
+```
+class DColor : public DValue, public QColor
+```
+
 #Struct:
 ```
 struct DThreadData{
@@ -84,3 +90,4 @@ size_t RestClient::readCallback(void *data, size_t size, size_t nmemb,
 ```
 typedef void (*DActionPoint)(DAction * action, DValue * value);
 ```
+
