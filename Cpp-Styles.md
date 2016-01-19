@@ -1,5 +1,5 @@
 
-Class:
+#Class:
 
 ```
 class DActionServer
@@ -21,7 +21,7 @@ public:
 
 };
 ```
-Struct:
+#Struct:
 ```
 struct DThreadData{
     long thread_id;
@@ -30,7 +30,7 @@ struct DThreadData{
 };
 
 ```
-For:
+#For:
 
 ```
 for(int i = 0; i < size; i++)
