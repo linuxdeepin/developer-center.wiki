@@ -21,7 +21,8 @@ filename.h file
 #Class header
 Class header files should have 
 ```
-#define <_CLASSNAME_>_H ```
+#define <_CLASSNAME_>_H
+```
 ```
 #ifndef CLASSNAME_H
 #define CLASSNAME_H
