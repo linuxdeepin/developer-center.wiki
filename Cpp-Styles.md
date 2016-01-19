@@ -21,10 +21,36 @@ public:
 
 };
 ```
+#class single inheritance:
+```
+class DAbsTime : public DValue
+{
+public:
+    DAbsTime();
+    void now();
+    DAbsTime(int y, int m, int d, int h, int min, int s);
+    void setDate(int y, int m, int d);
+    void setTime(int h, int m, int s);
+    QString encodeToString();
+    void encodeFromString(QString paramString);
+    QString getClassName();
 
-#class inheritance:
+    int m_year;
+    int m_month;
+    int m_day;
+    int m_hour;
+    int m_minute;
+    int m_second;
+};
+```
+
+#class multiple inheritance:
 ```
 class DColor : public DValue, public QColor
+{
+      ......
+
+};
 ```
 
 #Struct:
