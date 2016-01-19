@@ -1,3 +1,25 @@
+Centents
+
+
+
+
+
+#File name:
+
+.cpp file 
+.h file
+
+
+#class header files should have #define <_CLASSNAME_>_H
+```
+#ifndef CLASSNAME_H
+#define CLASSNAME_H
+
+...
+#endif // CLASSNAME_H
+
+```
+
 
 #Class:
 
