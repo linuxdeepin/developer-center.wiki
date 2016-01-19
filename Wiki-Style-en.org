@@ -2,8 +2,9 @@
 
 1. All the document formats that supported by Github is allowed, such
    as Markdown and Org
-2. The wiki pages will be classified, so make sure the new page link
-   exists under a category in *Home.md*
+2. The new added Wiki page should be reviewed by the administrator,
+   and the uncompleted one will be placed under **Drafts** category in
+   Home.md
 3. Use Chinese as the default language in document, but the file name
    should always are English, the first character should be
    capitalize, and dashes(-) are necessary between words. If is a
