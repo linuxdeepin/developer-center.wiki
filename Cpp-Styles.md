@@ -7,8 +7,8 @@
 
 #File name:
 
-.cpp file 
-.h file
+filename.cpp file 
+filename.h file
 
 #Include:
 ```
