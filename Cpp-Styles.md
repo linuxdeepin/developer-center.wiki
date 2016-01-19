@@ -39,9 +39,43 @@ for(int i = 0; i < size; i++)
 }
 ```
 
-#value
+#Value
 ```
 int m_size;
 int m_userID;
 int m_inputType
+```
+#Lamba
+```
+std::cout << [](int i) -> int { return std::abs(i); } (-2016);
+```
+#Function
+```
+/**
+ * @brief read callback function for libcurl
+ *
+ * @param pointer of max size (size*nmemb) to write data to
+ * @param size size parameter
+ * @param nmemb memblock parameter
+ * @param userdata pointer to user data to read data from
+ *
+ * @return (size * nmemb)
+ */
+size_t RestClient::read_callback(void *data, size_t size, size_t nmemb,
+                            void *userdata)
+{
+  /** get upload struct */
+  RestClient::upload_object* u;
+  u = reinterpret_cast<RestClient::upload_object*>(userdata);
+  /** set correct sizes */
+  size_t curl_size = size * nmemb;
+  size_t copy_size = (u->length < curl_size) ? u->length : curl_size;
+  /** copy data to buffer */
+  memcpy(data, u->data, copy_size);
+  /** decrement length and increment data pointer */
+  u->length -= copy_size;
+  u->data += copy_size;
+  /** return copied size */
+  return copy_size;
+}
 ```
