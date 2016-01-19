@@ -22,7 +22,7 @@ public:
 };
 ```
 
-#class inheritance
+#class inheritance:
 ```
 class DColor : public DValue, public QColor
 ```
