@@ -1,10 +1,10 @@
 #+TITLE: Contribution Guidelines for Developers
 
-** Introduction
+TODO: need rewrite
 
-   We'd like to invite you to contribute changes and make deepin even
-   better than it is today! Here are the guidelines we'd like you
-   to follow.
+We'd like to invite you to contribute changes and make Deepin even
+better than it is today! Here are the guidelines we'd like you to
+follow.
 
 ** Code of covenant
 
@@ -18,7 +18,7 @@
    and [[https://github.com/linuxdeepin][Github]] as mirrors in real-time. So you could clone projects
    from any one of them. But as the unique code-review system, we
    prefer to accept the pull requests in Gerrit instead of the
-   mirrors. More information about pull-request please have a look at 
+   mirrors. More information about pull-request please have a look at
    the following tutorial.
 
 ** Setup for Gerrit

@@ -1,5 +1,7 @@
 #+TITLE: Wiki Style
 
+*General*
+
 1. All the document formats that supported by Github is allowed, such
    as Markdown and Org
 2. The new added Wiki page should be reviewed by the administrator,

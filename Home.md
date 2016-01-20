@@ -8,22 +8,18 @@ Deepin 开发者中心基于 Github 构建，包括
 分，其中 Wiki 主要放置项目相关的技术文档，而 Issues 作为论坛使用，可以
 到里面讨论各种技术问题。
 
-任何人可以帮忙完善 Wiki 的内容，比如可以为中文页面添加翻译等，但为保证文
-档质量，须先阅读 [[Wiki 编写规范|Wiki-Style]]。
+任何人可以帮忙完善 Wiki 的内容，比如可以为中文页面添加翻译等，但为保证
+文档格式一致，须先阅读 [[Wiki 编写规范|Wiki-Style]]。
 
-为方便浏览，Wiki 页面会按照分类进行管理，常见问题请参考 [[FAQ|FAQ]]。
+为方便浏览，Wiki 页面会按照[[分类|Categories]]进行管理，常见问题请参考 [[FAQ|FAQ]]。
 
-**工作流程**
+**快速指南**
 
-**仓库相关**
+* [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
 
-**代码规范**
-
-**API 接口**
+* [[如何创建一个新项目|How-to-Create-a-New-Project]]
 
 **草稿**
 
-* [[Hacking 向导|Hacking-Guide-for-deepin]]
 * [[如何改进 Deepin 仓库|Improve-Repositories]]
 * [[Cpp 代码规范|Cpp-Styles]]
-* [[代码贡献向导|Contribution-Guidelines-for-Developers]]

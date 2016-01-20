@@ -1,0 +1,14 @@
+#+TITLE: Hacking Guide for Deepin
+
+为了让全世界更多优秀的人参与到 Deepin 的开发过程中，必须有一个更明确更
+开放的规范。这份hacking guide会尽快完善。他的创造过程也是deepin的一次
+成长。这里更多的不是技术问题，而是决策问题。避免猜测，导致不一致的风格
+引起困惑。
+
+We wish everyone Happy hacking in Deepin.
+
+** (TODO) How can I get all of projects which used for building Deepin ?
+
+** (TODO) Which branch should I use ?
+
+** (TODO) How I issue a problem ?

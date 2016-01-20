@@ -19,6 +19,7 @@
 **代码规范**
 * [[HACKING 模板|HACKING-Template]]
 * [[Golang 代码规范|Golang-Styles]]
+* [[Git 提交日志编写规范|Git-Commit-Message-Style]]
 
 **Debug**
 * [[调试 deepin-movie|Debugging-deepin-movie]]
