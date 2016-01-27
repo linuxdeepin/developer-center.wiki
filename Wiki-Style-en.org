@@ -17,5 +17,7 @@
 5. Generally, for a trademark that begin with a lowercase letter, just
    always capitalize it in the document[1]. So we should use *Deepin*
    instead of *deepin*
+6. Please don't insert links that could not be accessed by others,
+   such as the [[https://tower.im][tower]] pages
 
 [1] [[https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Trademarks#Trademarks_that_begin_with_a_lowercase_letter][Trademarks#Trademarks_that_begin_with_a_lowercase_letter]]

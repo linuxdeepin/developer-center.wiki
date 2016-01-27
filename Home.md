@@ -1,5 +1,3 @@
-欢迎访问 Deepin 开发者维基！
-
 **Deepin 开发者中心使用指南**
 
 Deepin 开发者中心基于 Github 构建，包括
@@ -15,11 +13,11 @@ Deepin 开发者中心基于 Github 构建，包括
 
 **快速指南**
 
-* [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
-* [[如何创建一个新项目|How-to-Create-a-New-Project]]
+- [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
+- [[如何创建一个新项目|How-to-Create-a-New-Project]]
 
 **草稿**
 
-* [[如何改进 Deepin 仓库|Improve-Repositories]]
-* [[Cpp 代码规范|Cpp-Styles]]
-* [[DDE Dock的插件开发|DDE-Dock-Plugin-Development]]
+- [[如何改进 Deepin 仓库|Improve-Repositories]]
+- [[Cpp 代码规范|Cpp-Styles]]
+- [[DDE Dock的插件开发|DDE-Dock-Plugin-Development]]

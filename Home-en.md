@@ -1,5 +1,3 @@
-Welcome to the Deepin developer wiki!
-
 **Deepin Developer Center Guidelines**
 
 TODO

@@ -1,5 +1,9 @@
 ## Introduction
 
+TODO 若上游项目已经存在 README?
+TODO Depends 添加连接
+TODO 列表按顺序排列
+
 This `README.md` template is based on project [open-source-project-template](https://github.com/cfpb/open-source-project-template) and is been modified to suit deepin's needs, in order to make all the projects in deepin have clean and consistent guidelines for the new comers.
 
 This template is consist of three parts
@@ -229,10 +233,11 @@ Shortcut keys list below:
 
 Any usage issues can ask for help via
 
-* [Gitter](https://gitter.im/orgs/linuxdeepin/rooms)
-* [IRC channel](https://webchat.freenode.net/?channels=deepin)
+* [GitHub developer center](https://github.com/linuxdeepin/developer-center/issues)
+* [IRC #deepin channel](http://webchat.freenode.net/?channels=deepin)
 * [Forum](https://bbs.deepin.org)
 * [WiKi](http://wiki.deepin.org/)
+* [Gitter](https://gitter.im/orgs/linuxdeepin/rooms)
 
 ## Getting involved
 
