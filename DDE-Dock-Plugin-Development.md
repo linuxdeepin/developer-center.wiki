@@ -214,7 +214,7 @@ DockPluginInterface
 >
 >>- 返回值
 >
->>	[规定格式的Json字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)，右键单击id对应的插件实例时显示
+>>	[规定格式的JSON字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)，右键单击id对应的插件实例时显示
 >
 >>- 参数：
 >
@@ -222,7 +222,7 @@ DockPluginInterface
 >
 >>- 说明
 >
->>	默认会提供"运行"和"移除"菜单选项，如果不想提供这两个选项，请返回空字符串，如果想显示其他菜单项，请按照[规定格式的Json字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)返回有效的字符串
+>>	默认会提供"运行"和"移除"菜单选项，如果不想提供这两个选项，请返回空字符串，如果想显示其他菜单项，请按照[规定格式的JSON字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)返回有效的字符串
 >
 >- virtual void invokeMenuItem(QString id, QString itemId, bool checked) = 0;
 >
@@ -238,7 +238,7 @@ DockPluginInterface
 >
 >>- 说明
 >
->>	详细参数请参考[规定格式的Json字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)(注：此处给出的连接目前是tower上的连接，组织以外的人员无法查看，请把文档更新到github的wiki上后及时通知本文维护者进行修改)
+>>	详细参数请参考[规定格式的JSON字符串](https://tower.im/projects/15081ba156b14fa4bd6d9e82f91edff3/docs/4d0833028a66408da6910ab3b909d6a8/)(注：此处给出的连接目前是tower上的连接，组织以外的人员无法查看，请把文档更新到github的wiki上后及时通知本文维护者进行修改)
 
 ### dockpluginproxyinterface.h
 

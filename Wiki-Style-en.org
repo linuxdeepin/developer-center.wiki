@@ -3,7 +3,8 @@
 *General*
 
 1. All the document formats that supported by Github is allowed, such
-   as Markdown and Org
+   as *Markdown* and *Org*. But the pages that should be edited by
+   others should be wrote by Markdown, such as *Home* and *Categories*
 2. The new added Wiki page should be reviewed by the administrator,
    and the uncompleted one will be placed under **Drafts** category in
    Home.md
@@ -19,5 +20,9 @@
    instead of *deepin*
 6. Please don't insert links that could not be accessed by others,
    such as the [[https://tower.im][tower]] pages
+7. Some abbreviations should be type as general rules, such as
+   - JSON
+   - DBus
+   - PPPoE
 
 [1] [[https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Trademarks#Trademarks_that_begin_with_a_lowercase_letter][Trademarks#Trademarks_that_begin_with_a_lowercase_letter]]
