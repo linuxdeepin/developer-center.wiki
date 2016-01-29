@@ -111,7 +111,7 @@ int m_size;
 int m_userID;
 int m_inputType
 ```
-#Lamba
+#Lambda
 ```
 std::cout << [](int i) -> int { return std::abs(i); } (-2016);
 ```
