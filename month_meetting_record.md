@@ -1,3 +1,5 @@
+会议情况参见: https://github.com/linuxdeepin/developer-center/wiki/developer_month_meeting
+
 时间: 2015年2月26 (周五) 下午2点:5点30    (考虑到是第一次会议且参与人员均是deepin员工，此次会议时间改为工作日)
 
 本次主题:
