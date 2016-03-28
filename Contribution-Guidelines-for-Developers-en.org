@@ -24,7 +24,7 @@ follow.
 ** Setup for Gerrit
 
    1. Sign in [[https://cr.deepin.io/#/admin/projects/][Gerrit]] through Github account.
-   2. Access [[https://cr.deepin.io/plugins/github-plugin-2.10-SNAPSHOT/static/account.html][this page]] to import account information manually. Just
+   2. Access [[https://cr.deepin.io/plugins/github-plugin-2.12/static/account.html][this page]] to import account information manually. Just
       press *Next* and will operate successful result with an empty
       page. You could repeat the operation later to keep same with
       the last Github account information.
