@@ -35,6 +35,8 @@ follow.
       missing default configuration
       : [gerrit]
       : defaultremote = origin
+　　　　ps: you can use *git review -r origin" to specify the review 
+      remote for temporary using
 
 ** Submitting a pull request
 
