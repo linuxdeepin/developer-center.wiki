@@ -1,4 +1,3 @@
-## Repository Review API
 home page: https://rr.deepin.io
 
 ### API Base
