@@ -4,7 +4,7 @@ home page: https://rr.deepin.io
 ### API Base
 https://rr.deepin.io/api/v1
 
-## 创建请求
+### 创建请求
 POST  /review
 
 #### headers
@@ -27,7 +27,7 @@ POST  /review
 }
 ```
 
-## 获取所有review状态信息
+### 获取所有review状态信息
 GET /reviews
 
 #### headers
@@ -67,7 +67,7 @@ GET /reviews
 ```
 
 
-## 获取单个review状态信息
+### 获取单个review状态信息
 GET /review/:review_id
 
 #### headers
@@ -115,7 +115,7 @@ GET /review/:review_id
 }
 ```
 
-## 评论接口
+### 评论接口
 POST /comment/:review_id
 
 #### headers
@@ -134,7 +134,7 @@ POST /comment/:review_id
 }
 ```
 
-## 测试结果接口
+### 测试结果接口
 POST /test_result/:review_id
 
 #### headers
@@ -153,7 +153,7 @@ POST /test_result/:review_id
 ```
 
 
-## 合并
+### 合并
 POST /merge/:review_id
 
 #### headers
@@ -170,7 +170,7 @@ POST /merge/:review_id
 }
 ```
 
-## 仓库合并结果
+### 反馈仓库合并结果
 POST /merge_result/:review_id
 
 #### headers
@@ -188,7 +188,7 @@ POST /merge_result/:review_id
 }
 ```
 
-## 丢弃
+### 丢弃
 POST /abandon/:review_id
 
 #### headers
@@ -205,7 +205,7 @@ POST /abandon/:review_id
 }
 ```
 
-## 重新触发review hook
+### 重新触发review
 POST /retrigger_review/:review_id
 
 #### headers
