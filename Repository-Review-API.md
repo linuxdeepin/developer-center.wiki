@@ -48,7 +48,7 @@ GET /reviews
                 "rpa": "http://pools.corp.deepin.com/ppa/dstore",
                 "rpa_codename": "experimental",
                 "status": "open",
-                "submit_timestamp": "1456999262"
+                "submit_timestamp": 1456999262
             },
             {
                 "id": 24,
@@ -58,7 +58,7 @@ GET /reviews
                 "rpa": "http://pools.corp.deepin.com/ppa/dstore",
                 "rpa_codename": "experimental",
                 "status": "open",
-                "submit_timestamp": "1456999262"
+                "submit_timestamp": 1456999262
             }
         ]
     }
@@ -89,24 +89,24 @@ GET /review/:review_id
         "comment": "comment",
         "shell": "echo hello world",
         "status": "open",
-        "submit_timestamp": "1456999262",
+        "submit_timestamp": 1456999262,
         "comments":[
             {
                 "submitter": "choldrim",
                 "content": "look good to me ;)",
-                "create_timestamp": "1456999262",
+                "create_timestamp": 1456999262,
                 "score": 1
             },
             {
                 "submitter": "wangyanli",
                 "content": "start testing",
-                "create_timestamp": "1456999262",
+                "create_timestamp": 1456999262,
                 "score": 0
             },
             {
                 "submitter": "wangyanli",
                 "content": "test failed",
-                "create_timestamp": "1456999262",
+                "create_timestamp": 1456999262,
                 "score": 0
             }
         ]
