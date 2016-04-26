@@ -220,3 +220,19 @@ POST /retrigger_review/:review_id
     "result": ""
 }
 ```
+
+### 官方仓库推送通知（用于刷新review状态）
+POST /repo/official_release
+
+### 参数
+无
+
+#### 返回数据
+```json
+{
+    "failed": false,
+    "result": ""
+}
+```
+
+##### ps: 所有放回状态中`failed`字段为`false`的表示处理正确
