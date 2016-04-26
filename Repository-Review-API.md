@@ -235,4 +235,5 @@ POST /repo/official_release
 }
 ```
 
-##### ps: 所有放回状态中`failed`字段为`false`的表示处理正确
+##### ps: 所有返回的数据中，`failed`字段为`false`的表示处理过程中没有异常，处理正确之意。
+
