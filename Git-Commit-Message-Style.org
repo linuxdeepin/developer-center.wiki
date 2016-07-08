@@ -72,7 +72,7 @@
       进行提交。绝大多时候写不出第一行就是因为一次提交过多了。让你的
       commit 更加原子性吧。
 
-    - 参考动词
+    - 参考动词 (可参考 [[https://jenkins.io/changelog/][jenkins的changelog]])
       - Fix
       - Release
       - Change
