@@ -10,7 +10,7 @@
 ** 获取代码
 
    Deepin 所有的代码均保存在自己的 [[https://cr.deepin.io/#/admin/projects/][Gerrit]] 代码审查平台，并且会实时同步
-   到 [[https://gitcafe.com/Deepin][Gitcafe]] and [[https://github.com/linuxdeepin][Github]] 以方便浏览，所以到其中任意一个下载源码均可。
+   到 [[https://github.com/linuxdeepin][GitHub]] 以方便浏览，所以到其中任意一个下载源码均可。
 
    但作为一个通用的官方代码审查平台，我们更期望开发者直接使用 Gerrit
    来推送代码合并请求，或者使用 Github，Deepin 的仓库管理人员会将请求
