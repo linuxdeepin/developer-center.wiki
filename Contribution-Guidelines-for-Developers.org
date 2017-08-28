@@ -19,9 +19,9 @@
 ** 配置 Gerrit
 
    1. 使用 GitHub 帐号登录 Deepin Gerrit
-   2. 选择页面顶部 GitHub->Profile 手动导入帐号信息。直接点击 Next 就
-      可以，成功后会跳转到一个空白页面。可以重复执行该步骤以保证使用最
-      新的 GitHub 帐号信息
+   2. 选择页面顶部 GitHub->Profile 手动导入帐号信息。直接点击 Next
+      即可，成功后会跳转到一个空白页面。可以重复执行该步骤以保证使用最新的 GitHub 帐号信息。
+      *请勿跳过该步骤* ，否则稍后提交 review 时会因电子邮箱地址不匹配而无法将提交推送至服务器。
    3. 在本地安装 *git-review* 工具，例如在 Debian 下可以执行下面的命令：
       : sudo apt-get install git-review
    4. 创建 *~/.config/git-review/git-review.conf* 并写入下面的内容以保
