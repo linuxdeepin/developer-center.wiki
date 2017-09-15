@@ -5,7 +5,7 @@
 ** 贡献者代码约定
 
    所有的 Deepin 项目均遵从 [[http://contributor-covenant.org/version/1/2/0/][Contributor Covenant 1.2]] 代码约定，默认情
-   况下我们认为开发者已经同意这份约定。任何疑问请咨询 *support@linuxdeepin.com* 。
+   况下我们认为开发者已经同意这份约定。任何疑问请咨询 *support@deepin.com* 。
 
 ** 获取代码
 
