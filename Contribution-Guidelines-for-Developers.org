@@ -89,3 +89,8 @@
 
       代码审查通过后，由上游开发者选择适当时机合并代码，同时会将贡献者
       的名字添加到项目下的 CONTRIBUTORS 文件。
+
+   8. CHANGELOG规范
+      1. 项目根目录下需要有一个CHANGELOG文件(实际是通过ls | grep -i change来检测),建议取名CHANGELOG.md
+      2. git push --tags时，对应tag必须出现在changelog文件中
+      3. 建议采用[[https://crates.io/crates/clog-cli][clog]] 并遵循 angular的[[https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md][commit规范]] 以便自动生成合理的CHANGELOG文件
