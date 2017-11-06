@@ -92,6 +92,6 @@
 
 ** 强制执行的规范
    1. CHANGELOG规范
-      1. 项目根目录下需要有一个CHANGELOG文件(通过 =ls | grep -i changelog= 检测),建议取名CHANGELOG.md
+      1. 项目根目录下需要有一个CHANGELOG文件(通过 =git ls-tree HEAD | grep -i changelog |head -n1= 检测),建议取名CHANGELOG.md
       2. git push --tags时，对应tag必须出现在changelog文件中 (通过 =grep -F -w $tag $changelog_file= 来检测)
       3. 建议采用[[https://crates.io/crates/clog-cli][clog]] 并遵循 angular的[[https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md][commit规范]] 以便自动生成合理的CHANGELOG文件
