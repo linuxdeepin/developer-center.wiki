@@ -106,3 +106,8 @@ follow.
 
     And we will append the author's name to CONTRIBUTORS file in the
     same project later.
+
+** Rules
+   1. Rules about CHANGELOG
+      1. There MUST be a CHANGELOG file under the root directory of project(checked via =git ls-tree HEAD | grep -i changelog |head -n1=). It is recommended to use the name =CHANGELOG.md=.
+      2. When doing =git push --tags=, the corresponding tag must exists in the changelog file (checked via =grep -F -w $tag $changelog_file=)
