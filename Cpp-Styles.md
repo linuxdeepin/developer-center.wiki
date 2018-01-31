@@ -177,3 +177,10 @@ align-pointer=name
 keep-one-line-blocks
 keep-one-line-statements
 ```
+
+### How to use astyle with qtcreator
+
+1. Install astyle with `sudo apt install astyle`
+2. Enable beautifier plugin in qtcreator
+3. Config beautifier and enable astyle, add the config above as en customized style
+4. Bind a shortcut if you want
