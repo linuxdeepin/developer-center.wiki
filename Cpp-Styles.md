@@ -1,9 +1,4 @@
-### Centents
-
-
-
-
-
+## Centents
 
 #File name:
 
@@ -162,4 +157,23 @@ inline namespace Action {
 
 ```
 using namespace YourNameSpace;
+```
+
+## Format c/c++ code style 
+
+We use astyle to format c/c++ code. The astyle config is:
+
+```
+indent=spaces=4
+style=otbs
+indent-labels
+pad-oper
+unpad-paren
+pad-header
+keep-one-line-statements
+convert-tabs
+indent-preprocessor
+align-pointer=name
+keep-one-line-blocks
+keep-one-line-statements
 ```
