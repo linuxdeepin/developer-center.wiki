@@ -72,6 +72,9 @@
       进行提交。绝大多时候写不出第一行就是因为一次提交过多了。让你的
       commit 更加原子性吧。
 
+    - 使用 [Angular Commit Message Format](https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md)， 可以方便使用clog工具生成CHANGELOG.md. 参考: [Generate CHNAGELOG.md with clog](https://github.com/linuxdeepin/developer-center/wiki/Generate-CHNAGELOG.md-with-clog)
+
+
     - 参考动词 (可参考 [[https://jenkins.io/changelog/][jenkins的changelog]])
       - Fix
       - Release
