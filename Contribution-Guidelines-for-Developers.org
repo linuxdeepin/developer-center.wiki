@@ -44,7 +44,7 @@
 
       首先要在本地创建一个新的分支用于写代码，分支名称须以 *contrib/* 作
       为前缀，例如 *contrib/network/bug/conn-missed* 和
-      *contrib/display/dev/support-multi-monitors* ，具体请参考 [[分支命名规范|Git-Branch-Name-Style]]。
+      *contrib/display/dev/support-multi-monitors* ，具体请参考 [[分支命名规范|Git-Branch-Naming-Conventions]]。
 
    3. 编写代码
 
