@@ -6,7 +6,7 @@ TODO: necesita reescribir
 
 ##  Código de pacto
 
-Todos los proyectos de Deepin se adhieren a [[Contributor Covenant 1.2](http://contributor-covenant.org/version/1/2/0/)]]. Al participar, se espera que mantenga este código. Informe un comportamiento inaceptable a *support@linuxdeepin.com*.
+Todos los proyectos de Deepin se adhieren a Contributor Covenant 1.2(http://contributor-covenant.org/version/1/2/0/). Al participar, se espera que mantenga este código. Informe un comportamiento inaceptable a *support@linuxdeepin.com*.
 
 ## Obtener código
 
