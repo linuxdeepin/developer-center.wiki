@@ -1,4 +1,4 @@
-#+TITLE: Pautas de contribución para desarrolladores
+# Pautas de contribución para desarrolladores
 
 TODO: necesita reescribir
 
