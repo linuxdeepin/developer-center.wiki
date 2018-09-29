@@ -58,7 +58,7 @@ Además, añada URL relacionadas en líneas separadas, por ejemplo, agregue la U
 ###  Revisión de código
 
 Ahora es el momento de pasar el código a Gerrit y esperar su revisión. Tenga cuidado, debe seleccionar la rama ascendente correcta, como esta
-    : git review release/1.0
+    ` git review release/1.0`
 
 Si tiene éxito, el comando imprimirá una nueva página de revisión de Gerrit, acceda a ella y agregue revisores. En general, debe agregar propietario (s) del proyecto como revisor (es). Si no está seguro, solo agregue nuestro mantenedor de la comunidad (@derekdai o @fasheng) como revisor.
 
