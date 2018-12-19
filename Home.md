@@ -16,6 +16,10 @@ Deepin 开发者中心基于 Github 构建，包括
 - [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
 - [[如何创建一个新项目|How-to-Create-a-New-Project]]
 
+**工作流程**
+
+- [[深度滚动更新工作流程]]
+
 **草稿**
 
 - [[如何改进 Deepin 仓库|Improve-Repositories]]
