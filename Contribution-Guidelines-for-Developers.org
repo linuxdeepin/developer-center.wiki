@@ -2,6 +2,8 @@
 
 欢迎大家积极贡献代码以使 Deepin 变得更加完善！下面是一份简易指南。
 
+/注：文档待更新。我们计划逐步将项目代码审核和协作平台从现在的 Gerrit 迁移到 GitHub，在迁移完成之前，对于依然没有完成迁移的项目，请参考下面的步骤提交你的 Patch，对于已经迁移到 GitHub 的项目，你可以直接通过 GitHub Pull Request 提交你的 Patch，请参见本 Wiki 最后的附注了解已经迁移到 GitHub 的项目列表/
+
 ** 贡献者代码约定
 
    所有的 Deepin 项目均遵从 [[http://contributor-covenant.org/version/1/2/0/][Contributor Covenant 1.2]] 代码约定，默认情
@@ -17,6 +19,8 @@
    导入到 Gerrit。具体流程请参见下文。
 
 ** 配置 Gerrit
+
+/注：该步骤已过时，当你使用 GitHub 登录 Gerrit 时，你的 GitHub 账号需要至少设置有一个公开的邮箱，我们的 Gerrit 读取这些邮箱用作配置你的可用邮箱。另外，在 Gerrit 重设你的主要邮箱时可能提示错误，此时重新登录 Gerrit 即可生效/
 
    1. 使用 GitHub 帐号登录 Deepin Gerrit
    2. 选择页面顶部 GitHub->Profile 手动导入帐号信息。直接点击 Next
@@ -95,3 +99,9 @@
       1. 项目根目录下需要有一个CHANGELOG文件(通过 =git ls-tree HEAD | grep -i changelog |head -n1= 检测),建议取名CHANGELOG.md
       2. git push --tags时，对应tag必须出现在changelog文件中 (通过 =grep -F -w $tag $changelog_file= 来检测)
       3. 建议采用[[https://crates.io/crates/clog-cli][clog]] 并遵循 angular的[[https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md][commit规范]] 以便自动生成合理的[[https://github.com/linuxdeepin/dde-control-center/blob/master/CHANGELOG.md][CHANGELOG]]文件
+
+----------
+
+附注：已经迁移到 GitHub 的项目：
+
+ - [[https://github.com/linuxdeepin/deepin-terminal][深度终端]]
