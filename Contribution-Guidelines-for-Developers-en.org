@@ -1,6 +1,6 @@
 #+TITLE: Contribution Guidelines for Developers
 
-/TODO: Need rewrite. Some of our projects are moving to GitHub from Gerrit, you can directly submit Pull Request from GitHub for the projects which already moved to GitHub. See the appendix for a list of project you can submit PR from GitHub./
+/TODO: This wiki page need rewrite. We already migrated the code review platform from Gerrit to GitHub, you can directly submit Pull Request from GitHub now./
 
 We'd like to invite you to contribute changes and make Deepin even
 better than it is today! Here are the guidelines we'd like you to
@@ -21,8 +21,6 @@ follow.
    the following tutorial.
 
 ** Setup for Gerrit
-
-/TODO: These steps may be outdated and should be update. You no longer need to import your GitHub account info manually, but you should set at least one public email address in your GitHub account instead. Gerrit will fetch and use your GitHub public email address directly./
 
    1. Sign in [[https://cr.deepin.io/#/admin/projects/][Gerrit]] through GitHub account.
    2. Access [[https://cr.deepin.io/plugins/github-plugin-2.12/static/account.html][this page]] to import account information manually. Just
@@ -113,9 +111,3 @@ follow.
    1. Rules about CHANGELOG
       1. There MUST be a CHANGELOG file under the root directory of project(checked via =git ls-tree HEAD | grep -i changelog |head -n1=). It is recommended to use the name =CHANGELOG.md=.
       2. When doing =git push --tags=, the corresponding tag must exists in the changelog file (checked via =grep -F -w $tag $changelog_file=)
-
--------------
-
-Appendix: List of projects we already moved from Gerrit to GitHub:
-
- - [[https://github.com/linuxdeepin/deepin-terminal][Deepin Terminal]]
