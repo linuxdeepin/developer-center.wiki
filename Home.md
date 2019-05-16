@@ -25,4 +25,4 @@ Deepin 开发者中心基于 Github 构建，包括
 
 - [[如何改进 Deepin 仓库|Improve-Repositories]]
 - [[Cpp 代码规范|Cpp-Styles]]
-- ~~[[DDE Dock的插件开发|DDE-Dock-Plugin-Development]]~~
+- [DDE Dock的插件开发](https://github.com/linuxdeepin/dde-dock/blob/master/plugins/plugin-guide/plugins-developer-guide.md)
