@@ -40,7 +40,7 @@ After make sure your change can be accpeted, please follow these notes:
 #### Notes for Your Commits
 
 1. Coding Style<br/>
-Before the hacking work, it is strongly recommended to read the code specifications to ensure the uniform style, and for some special projects, reading the HACKING file in root directory will get more useful information.
+Before the hacking work, it is strongly recommended to read the code specifications to ensure a uniform style, and for some special projects, reading the HACKING file in root directory will give you useful information.
 2. Commit Message Guideline<br/>
 Please follow the [commit message guideline we used now](https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md). Which will help the maintainer use [clog-cli](https://github.com/clog-tool/clog-cli) to generate changelog. To know more about the commit message, plase refer to [[Git Commit Message Style|Git-Commit-Message-Style]].
 3. Atomic Pull Requests<br/>
