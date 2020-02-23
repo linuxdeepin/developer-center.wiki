@@ -1,6 +1,6 @@
 # Developers Contribution Guidelines
 
-Welcome! Whatever you would like to implement a new feature for a certain application, or submit a simple patch, even just fix typos, your help is greatly appreciated. We'd like to invite you to contribute changes and make Deepin even
+Welcome! Whatever you would like to implement a new feature for a certain application, or submit a simple patch, even just to fix typos – your help is greatly appreciated. We'd like to invite you to contribute changes and make Deepin even
 better than it is today!
 
 Let's get you started.
