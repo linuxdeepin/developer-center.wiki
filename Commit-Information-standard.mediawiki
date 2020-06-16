@@ -1,11 +1,9 @@
 =Commit 提交规范=
-
-==提交格式规范==
 https://www.conventionalcommits.org/zh-hans
 
 除特定关键字，其他内容推荐使用中文描述（信息容易理解更为优先），其中 Log 字段的内容必须使用中文
 
-==提交內容规范==
+=提交內容规范=
 大多数项目提交采用此方案, 部分比较特殊参考后文部分
 
 <pre>
@@ -31,7 +29,7 @@ Issue: fix #1, fix #2
 *需要注意的是，fix、Log、Task、Issue等关键字后面皆使用了":"，并且":"后面存在一个英文空格字符
 *title、Description、Log 为必填项，Bug、Issue、Task根据需要
 
-==wine git commit 规范==
+=wine git commit 规范=
 
 *主题格式: <pre><模块名><冒号><空格><大写字母开头的句子><英文句号></pre>
 模块名全部小写, 句子的第一个单词是动词并且不要用过去分词形式(即不要加ed):
@@ -76,7 +74,7 @@ Date:   Wed Jul 26 10:43:25 2006 +0200
 
 *git commit的时候加上-s参数，对commit进行签名, 这是wine的最新要求。
 
-==工具及自动化==
+=工具及自动化=
 
 安装前置依赖，sudo apt install python3-pip
 
