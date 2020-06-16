@@ -5,7 +5,7 @@ TODO
 **Quick Start**
 
 * [[Contribution Guidelines|Contribution-Guidelines-for-Developers-en]]
-* [[Commit-Information-standard|Commit-Information-standard]]
+* [[Commit-Information-standard|Commit-Information-standard-en]]
 
 **Drafts**
 
