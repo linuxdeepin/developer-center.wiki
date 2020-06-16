@@ -26,8 +26,7 @@ fix: 移除获取硬件信息的接口
 Issue: fix #1, fix #2
 </pre>
 
-*需要注意的是，fix、Log、Task、Issue等关键字后面皆使用了":"，并且":"后面存在一个英文空格字符
-*title、Description、Log 为必填项，Bug、Issue、Task根据需要
+*需要注意的是，fix、Issue等关键字后面皆使用了":"，并且":"后面存在一个英文空格字符
 
 =wine git commit 规范=
 
