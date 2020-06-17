@@ -41,7 +41,7 @@
 1. 代码风格<br/>
 请您在开始前优先查看项目内有没有单独的代码风格规范文档，如果没有，请按照项目本身的代码风格编写新的代码。您可以到[[分类|Categories]]页面寻找相关文档。
 2. Commit 信息规范<br/>
-请遵循 [angular 的 commit 信息格式规范](https://github.com/conventional-changelog/conventional-changelog/blob/a5505865ff3dd710cf757f50530e73ef0ca641da/conventions/angular.md)，至少应当保证提交信息的第一行保持 `<类型>(<模块>): <提交主题描述>` （如 `fix(dock): avoid race condition`）的格式，以便后续维护者在发布版本前通过 [clog-cli](https://github.com/clog-tool/clog-cli) 自动生成更新日志。另请参见 [[Git 提交日志编写规范|Git-Commit-Message-Style]]。
+请参考 [commit 信息格式规范](https://github.com/linuxdeepin/developer-center/wiki/Commit-Information-standard)，
 3. 一个 Pull Request 只做一件事<br/>
 您可能会希望对某个项目做一系列的改动，但为了保证代码的提交信息的有序，也为了保证代码审核方便有序，请保证您的一个 Pull Request 只做一件事，对于不同的修改内容，请提交多个不同的 Pull Request 来做。
 
