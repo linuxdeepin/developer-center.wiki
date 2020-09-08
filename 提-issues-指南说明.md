@@ -26,7 +26,7 @@ Hi～ ，大家好：
 
 ## 其他：
 
-​		会有人定期查看这些仓库的 issues 和 pr ，若是有遗漏，或者不及时情况，可以尝试 @ 如下名单、或者@你绝的活跃的相关 deepin 的人：
+​		会有人定期查看这些仓库的 issues 和 pr ，若是有遗漏，或者不及时情况，可以尝试 @ 如下名单、或者@你认为活跃的相关 deepin 的人：
 
 @xmuli  @justforlxz  @felixonmars  @z966768  @juteman  @zccrs  @zmj1010  @zhuxiujuancindy  @electricface  @hualet  @jouyouyun
 
