@@ -5,6 +5,8 @@ TODO
 **Quick Start**
 
 * [[Contribution Guidelines|Contribution-Guidelines-for-Developers-en]]
+* [[Instructions for raising issues「update」|Instructions-for-raising-issues]]
+
 * [[Commit-Information-standard|Commit-Information-standard-en]]
 
 **Drafts**
