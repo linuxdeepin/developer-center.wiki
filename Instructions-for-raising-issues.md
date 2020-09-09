@@ -1,14 +1,14 @@
 Hi~, everyone:
 
-## If you are the issuer:
+## If you are an issue contributor:
 
- Because of everyone’s love of the community, in order to deal with issues more effectively, I decided to make some strategic adjustments. **Please follow-up feedback bugs/suggests to the corresponding warehouses, no need to concentrate on the `developer-center` warehouse. Feedback; ** Someone will pay attention to these warehouses and provide related answers.
+ Because of everyone’s love of the community, in order to deal with issues more effectively, I decided to make some strategic adjustments. **Please follow-up feedback bugs/suggests to the corresponding repositories, no need to open issues in the `developer-center` repo; ** Someone will pay attention to the individual repositories and provide related answers.
 
 <br>
 
 ## If you are a member of the deepin team:
 
- You need to be concerned about the warehouse in the area you are responsible for, click on the subscription of the warehouse you are responsible for, so that when there are new issues or prs, they will be concentrated in the notification of the personal account and displayed.
+ You should take care of those repos that you are responsible for. Make sure you are watching those repos, so that when there are new issues or pull requests, they will appear on your GitHub notification page.
 
  <img src="https://cdn.jsdelivr.net/gh/xmuli/xmuliPic@pic/2020/20200907180629.png" width="30%"/>
 
@@ -17,15 +17,15 @@ Hi~, everyone:
 <br>
 <br>
 
-## If you are a pr contributor or interested in certain repositories:
+## If you are a pull request contributor or interested in certain repositories:
 
-You can follow the subscription you want to follow the warehouse.
+You can simply start watching the repos you're interested in.
 
 <br>
 
-## Other:
+## Others:
 
- Someone will check the issues and pr of these warehouses regularly. If there are omissions or untimely situations, you can try @ the following list、Or @ you think the active deepin people:
+ Someone will check the issues and pull requests of these repos regularly. If some were ignored or weren't processed in time, you can try mentioning the following members, or any Deepin contributors you consider active:
 
 @xmuli  @justforlxz  @felixonmars  @z966768  @juteman  @zccrs  @zmj1010  @zhuxiujuancindy  @electricface  @hualet  @jouyouyun
 
@@ -37,4 +37,4 @@ You can follow the subscription you want to follow the warehouse.
 
 <br>
 
-Update 2020-09-08
+Update 2020-09-10
