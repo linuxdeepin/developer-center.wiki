@@ -29,7 +29,11 @@ You can follow the subscription you want to follow the warehouse.
 
 @xmuli  @justforlxz  @felixonmars  @z966768  @juteman  @zccrs  @zmj1010  @zhuxiujuancindy  @electricface  @hualet  @jouyouyun
 
-<img src="https://cdn.jsdelivr.net/gh/xmuli/xmuliPic@pic/2020/20200909151719.png" width="100%"/>
+<br>
+
+<img src="https://cdn.jsdelivr.net/gh/xmuli/xmuliPic@pic/2020/20200909151719.png" width="80%"/>
+
+<br>
 
 <br>
 
