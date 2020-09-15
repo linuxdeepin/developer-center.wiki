@@ -2,7 +2,8 @@ Hi~, everyone:
 
 ## If you are an issue contributor:
 
- Because of everyone’s love of the community, in order to deal with issues more effectively, I decided to make some strategic adjustments. **Please follow-up feedback bugs/suggests to the corresponding repositories, no need to open issues in the `developer-center` repo; ** Someone will pay attention to the individual repositories and provide related answers.
+ Because of everyone’s love of the community, in order to deal with issues more effectively, I decided to make some strategic adjustments. 
+ **Please follow-up feedback bugs/suggests to the corresponding repositories, no need to open issues in the `developer-center` repo;** Someone will pay attention to the individual repositories and provide related answers.
 
 <br>
 
