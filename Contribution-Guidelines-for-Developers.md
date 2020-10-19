@@ -41,7 +41,7 @@
 1. 代码风格<br/>
 请您在开始前优先查看项目内有没有单独的代码风格规范文档，如果没有，请按照项目本身的代码风格编写新的代码。您可以到[[分类|Categories]]页面寻找相关文档。
 2. Commit 信息规范<br/>
-请参考 [commit 信息格式规范](https://github.com/linuxdeepin/developer-center/wiki/Commit-Information-standard)，
+请参考 [commit 信息格式规范](https://github.com/linuxdeepin/developer-center/wiki/Commit%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83)，
 3. 一个 Pull Request 只做一件事<br/>
 您可能会希望对某个项目做一系列的改动，但为了保证代码的提交信息的有序，也为了保证代码审核方便有序，请保证您的一个 Pull Request 只做一件事，对于不同的修改内容，请提交多个不同的 Pull Request 来做。
 
