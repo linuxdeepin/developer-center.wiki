@@ -16,7 +16,7 @@ Deepin 开发者中心基于 Github 构建，包括
 - [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
 - [[提 issues 指南说明「更新」|提-issues-指南说明]]
 - [[如何创建一个新项目|How-to-Create-a-New-Project]]
-- [[Commit 信息规范|Commit%E6%8F%90%E4%BA%A4%E8%A7%84%E8%8C%83]]
+- [[Commit 信息规范|Commit提交规范]]
 - [deepin 线路图 2020](https://github.com/linuxdeepin/developer-center/wiki/deepin-%E7%BA%BF%E8%B7%AF%E5%9B%BE-2020)
 
 **工作流程**
