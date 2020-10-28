@@ -13,7 +13,7 @@ title (mandatory, not blank: brief summary title)
 
 Description (mandatory, not blank: detailed description)
 
-Log: (mandatory, can be empty: easy for product people to understand)
+Log: (Compulsory, can be empty (not recommended): will be used by the internal crp system, do not know how to fill in, just repeat the title content)
 Bug: (Optional, can be empty: connect for bug)
 Issue: (Optional, can be empty: fixed issuse link)
 Task: (Optional, can be empty: Task link, external parties not available)
