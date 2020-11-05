@@ -3,8 +3,7 @@
 
 第三方或者个人(包含内部人员),  提交贡献, 需要同样的遵循内部 `commit` 规范.
 
-**注：由于格式原因，一个pull requests仅对应一次commit, 如果你有多个commit需要提交，请创建多个pull request, 而不是放到一个pull request中**
-
+***注：由于格式原因，一个pull requests仅对应一次commit, 如果你有多个commit需要提交，请创建多个pull request, 而不是放到一个pull request中***
 <br>
 
 ### 标准:
