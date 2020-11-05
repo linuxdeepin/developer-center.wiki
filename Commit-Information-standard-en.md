@@ -4,6 +4,7 @@
 
 Third parties or individuals (including insiders), submitting contributions, need to follow the same internal `commit` format.
 
+***Note: Because the format of gerrit, please submit with one pull request map to one commit, if you have numbers of commits, you should create more pull request***
 <br>
 
 ### Standard:
