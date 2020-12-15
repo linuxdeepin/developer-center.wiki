@@ -2,7 +2,7 @@ Hi～ ，大家好：
 
 ## 若你是提 issues 者  ：
 
-​	因大家对于社区的喜爱，为了更加有效的处理 issues 问题；决定进行一定的策略调整，**请大家后续反馈 bug / suggest 到各对应仓库反馈，不需再集中到 `developer-center` 仓库进行反馈；** 会有人去关注这些仓库和进行相关的解答。
+   因大家对于社区的喜爱，为了更加有效的处理 issues 问题；决定进行一定的策略调整，**请大家后续反馈 bug / suggest 到各对应仓库反馈，不需再集中到 `developer-center` 仓库进行反馈；** 会有人去关注这些仓库和进行相关的解答。
 
 <br>
 
@@ -23,7 +23,7 @@ Hi～ ，大家好：
 
 ## 其他：
 
-		若是有遗漏，或希望及时获取回复，可以尝试 @ 如下名单、或者@你认为活跃的相关 deepin 的人：
+    若是有遗漏，或希望及时获取回复，可以尝试 @ 如下名单、或者@你认为活跃的相关 deepin 的人：
 
 @xmuli  @justforlxz  @felixonmars  @z966768  @juteman  @zccrs  @zmj1010  @zhuxiujuancindy  @electricface  @hualet  @jouyouyun
 
