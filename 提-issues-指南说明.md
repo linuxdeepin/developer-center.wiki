@@ -29,4 +29,6 @@ Hi～ ，大家好：
 
 <br>
 
-更新于 2020-12-15
+提交issue时，请使用该模板进行创建。https://github.com/linuxdeepin/developer-center/blob/master/.github/ISSUE_TEMPLATE/bug-or-suggest-report-------------.md
+
+更新于 2021-04-19
