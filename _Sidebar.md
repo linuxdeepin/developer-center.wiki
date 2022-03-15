@@ -1,3 +1,3 @@
-[[中文|Home]]
+[[中文首页|Home]]
 
-[[English|Home-en]]
+[[English Homepage|Home-en]]
