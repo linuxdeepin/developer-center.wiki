@@ -14,7 +14,7 @@ Deepin 开发者中心基于 Github 构建，包括
 **快速指南**
 
 - [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
-- [[提 issues 指南说明|提-issues-指南说明]]
+- [[问题反馈指南|问题反馈指南]]
 - [[Commit 信息规范|Commit提交规范]]
 
 **工作流程**
