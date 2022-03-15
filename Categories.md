@@ -4,14 +4,15 @@
 
 ### 技术总览
 - [[DDE 技术总览|DDE-Technology-Overview]]
-- [[DDE Dock的插件开发|DDE-Dock-Plugin-Development]]
+- [DDE Dock 插件开发指南](https://github.com/linuxdeepin/dde-dock/blob/master/plugins/plugin-guide/plugins-developer-guide.md)
+- [深度文件管理器在线文档](https://linuxdeepin.github.io/dde-file-manager/index-zh.html)
 
 ### 工作流程
 
 ### 仓库相关
 - [[官方源简介|Official-Repository-Sources]]
-- [[Git 分支规范|Git-Branches-Rules]]
-- [[Git Tag 规范|Git-Tagging-Rules]]
+- [[Git 分支命名规范|Git-Branch-Naming-Conventions#版本号约定]]
+- [[版本号约定|Git-Branch-Naming-Conventions#版本号约定]]
 
 ### API 接口
 - [[pkg_debian/branchs.json|pkg-debian-branchs.json]]
