@@ -60,6 +60,7 @@ class Fn_Test
 
 ``` cpp
 /*!
+@~chinese
 @file test.h
 
 这里是 test.h 的描述
