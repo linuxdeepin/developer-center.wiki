@@ -1,7 +1,5 @@
 # C++ 项目接口文档手册
 
-*WIP*
-
 ## 项目文件结构
 
 在 docs 中存放项目相关的文档资料，可以为 Markdown 文件和 `.地区代码.dox` 扩展名的 C++ Doxygen 注释文档。
@@ -83,7 +81,17 @@ Fn_Test 的详情.
 */
 ```
 
-## 检查项
+## 配置方式
+
+### 配置生成
+
+Doxygen 使用 Doxyfile 维护和管理配置，但为了方便文档相关的自动化流程，我们使用 CMake 来管理相应的配置，并确保必要的配置以缓存变量的形式对外暴露，以便外部调用时控制（参见最下方“检查项”一节）。
+
+示例配置可参考 [dtkwidget 项目的 doc/CMakeLists.txt](https://github.com/linuxdeepin/dtkwidget/blob/master/doc/CMakeLists.txt) ([永久链接](https://github.com/linuxdeepin/dtkwidget/blob/26509c34800a5634db16377ded0d3e746bcfbca8/doc/CMakeLists.txt))，根据项目自身情况酌情修改配置即可。
+
+在 CMakeLists.txt 无误的情况下，使用 `cmake` 时，传递 `-DDOXYGEN_GENERATE_HTML="YES"` 即可在生成目录下的 `docs/html` 目录下生成 HTML 文档。其它用法请参见下面的“检查项”一节。
+
+### 检查项
 
 - 可以在执行 cmake 默认配置后，通过 `make doxygen` 生成 qch 文档，且可通过 cmake 传入 `-DQCH_INSTALL_DESTINATION` 来配置 qch 的安装位置
 - 可以在执行 cmake 时传入 `-DDOXYGEN_GENERATE_XML="YES"` 配置后，通过 `make doxygen` 在构建目录内的 `docs/xml/` 子目录中生成 XML 文档信息
