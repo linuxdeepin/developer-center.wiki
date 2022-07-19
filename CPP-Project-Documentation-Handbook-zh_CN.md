@@ -95,5 +95,5 @@ Doxygen 使用 Doxyfile 维护和管理配置，但为了方便文档相关的�
 
 - 可以在执行 cmake 默认配置后，通过 `make doxygen` 生成 qch 文档，且可通过 cmake 传入 `-DQCH_INSTALL_DESTINATION` 来配置 qch 的安装位置
 - 可以在执行 cmake 时传入 `-DDOXYGEN_GENERATE_XML="YES"` 配置后，通过 `make doxygen` 在构建目录内的 `docs/xml/` 子目录中生成 XML 文档信息
-- 可以在执行 cmake 时传入 `-DDOXYGEN_GENERATE_HTML="YES" -DDOXYGEN_HTML_EXTRA_STYLESHEET="/path/to/stylesheet.css" -DDOXYGEN_TAGFILES="qtcore.tags=http://qt-project.org/doc/qt-5/"` 配置后，通过 `make doxygen` 在构建目录内的 `docs/html/` 子目录中生成 HTML 文档
+- 可以在执行 cmake 时传入 `-DDOXYGEN_GENERATE_HTML="YES" -DDOXYGEN_HTML_EXTRA_STYLESHEET="/path/to/stylesheet.css" -DDOXYGEN_TAGFILES="qtcore.tags=http://doc.qt.io/qt-5/"` 配置后，通过 `make doxygen` 在构建目录内的 `docs/html/` 子目录中生成 HTML 文档
 - 可以通过 `DOXYGEN_FILE_PATTERNS` 与 `DOXYGEN_OUTPUT_LANGUAGE` 控制生成文档的语言（默认中文即可）
