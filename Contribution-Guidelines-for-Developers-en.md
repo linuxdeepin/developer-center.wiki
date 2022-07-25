@@ -9,7 +9,7 @@ Let's get you started.
 
 All projects comes with its `LICENSE`, so before you start, make sure you read and agree the license.
 
-All Deepin projects adheres to the [Contributor Covenant 1.2](https://www.contributor-covenant.org/version/1/2/0/code-of-conduct.html). By participating, you are expected to uphold this code. Please report unacceptable behavior to *support@linuxdeepin.com*.
+All Deepin projects adheres to the [Contributor Covenant 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/). By participating, you are expected to uphold this code. Please report unacceptable behavior to *support@linuxdeepin.com*.
 
 ## Fetching the Source Code
 
