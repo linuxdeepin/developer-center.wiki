@@ -12,7 +12,7 @@
 
 ### 行为准则
 
-健康的社区需要大家共同创造，在此我们使用 [Contributor Covenant 1.2 贡献者行为准则](https://www.contributor-covenant.org/version/1/2/0/code-of-conduct.html)，请大家一同遵守。
+健康的社区需要大家共同创造，在此我们使用 [Contributor Covenant 2.1 贡献者行为准则](https://www.contributor-covenant.org/zh-cn/version/2/1/code_of_conduct/)，请大家一同遵守。
 
 ## 获取代码
 
