@@ -24,10 +24,6 @@
 
 ## 提交补丁或 Pull Request（拉取请求）
 
-*注：deepin 目前的开发平台并未完全迁移至 GitHub，尽管一部分项目已迁移至 GitHub，但仍有项目未完成迁移。我们有计划逐步将剩余的项目迁移到 GitHub，以便更方便的接受来自社区的代码贡献。对于迁移进度，请参阅 [这里](https://github.com/linuxdeepin/developer-center/discussions/3050)。*
-
-*另注：下面的描述适用于已迁移至 GitHub 进行开发和代码协作的项目。对于尚未迁移至 GitHub 进行协作的项目，您仍可创建 Pull Request，但代码的 Review 与合并过程可能会相应的滞后。*
-
 我们接受 GitHub Pull Request ，开发提交的合并均通过 Pull Request 进行，你可以直接点击对应项目的 Fork 按钮得到你自己的 Fork，在其上方进行提交，并在修改完毕后直接通过 GitHub 网页发起 Pull Request 即可。对于 Pull Request 的介绍和使用方式，可以参阅 [GitHub 帮助文档中的 “关于拉取请求” 部分](https://docs.github.com/cn/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)。
 
 得益于 GitHub 所提供的代码 Review 和自动化工具，我们可以更方便的进行代码评审并根据自动构建来更及时的发现代码中存在的问题，故我们建议您优先考虑使用 Pull Request 进行代码贡献。当然，如果您不希望使用 GitHub Pull Request 或因为一些原因无法使用它，您依然可以通过提供 patch 或 diff 文件/代码片段等方式贡献代码，您可以以任何我们看得到的方式提交您的 patch 给我们。
