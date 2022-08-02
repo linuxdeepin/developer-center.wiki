@@ -16,11 +16,13 @@ Deepin 开发者中心基于 Github 构建，包括
 - [[开发者代码贡献指南|Contribution-Guidelines-for-Developers]]
 - [[问题反馈指南]]
 - [[Commit 提交信息规范]]
+- [[C++ 项目文档编写手册|CPP-Project-Documentation-Handbook-zh_CN]]
 
 **工作流程**
 
 - [[深度基于时间的滚动更新工作流程]]
 - [[分支命名规范|Git-Branch-Naming-Conventions]]
+- [[Pull Request 机器人命令清单|Pull-Request-Bot-Commands-List]]
 
 **草稿**
 
