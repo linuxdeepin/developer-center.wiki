@@ -7,6 +7,10 @@ Command              | Explain                                | 说明
 `/merge`             | Merge PR if meed all merge requirement | 在满足所有合并要求时，执行合并
 `/+1` or `/approve`  | Add a approve label (maintainer-only)  | 添加一个 approve 标签
 
+`/check jobname` Usage | `/check jobname` 用法
+-----------------------|----------------------
+Assume you want to retrigger a job says<br> `build-distribution / check_job / archlinux-build`,<br> then you need to use <br>`/check archlinux-build` or <br>`/check check_job/archlinux-build` or <br>`/check build-distribution/check_job/archlinux-build`<br>to retrigger it. | 假定你要重新触发一个显示为 <br>`build-distribution / check_job / archlinux-build` <br>的任务，那么你需要使用 <br>`/check archlinux-build` 或 <br>`/check check_job/archlinux-build` 或 <br>`/check build-distribution/check_job/archlinux-build` <br>任一方式进行触发。
+
 Merge Requirement:
 
 1. At least one valid approval (from people who have [at leaset *write* permission](https://docs.github.com/en/organizations/managing-access-to-your-organizations-repositories/repository-roles-for-an-organization#permissions-for-each-role)).
