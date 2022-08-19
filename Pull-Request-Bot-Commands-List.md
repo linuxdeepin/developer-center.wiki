@@ -9,7 +9,7 @@ Command              | Explain                                | 说明
 
 `/check jobname` Usage | `/check jobname` 用法
 -----------------------|----------------------
-Assume you want to retrigger a job says<br> `build-distribution / check_job / archlinux-build`,<br> then you need to use <br>`/check archlinux-build` or <br>`/check check_job/archlinux-build` or <br>`/check build-distribution/check_job/archlinux-build`<br>to retrigger it. | 假定你要重新触发一个显示为 <br>`build-distribution / check_job / archlinux-build` <br>的任务，那么你需要使用 <br>`/check archlinux-build` 或 <br>`/check check_job/archlinux-build` 或 <br>`/check build-distribution/check_job/archlinux-build` <br>任一方式进行触发。
+Assume you want to retrigger a job says<br> `build-distribution / check_job / archlinux-build`,<br> then you need to use <br>`/check archlinux-build` or <br>`/check check_job/archlinux-build`<br>to retrigger it. | 假定你要重新触发一个显示为 <br>`build-distribution / check_job / archlinux-build` <br>的任务，那么你需要使用 <br>`/check archlinux-build` 或 <br>`/check check_job/archlinux-build` <br>任一方式进行触发。
 
 Merge Requirement:
 
