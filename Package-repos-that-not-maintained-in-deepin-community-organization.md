@@ -3,5 +3,6 @@ Due to GitHub's limitation of single-file size in a repo, we will maintain the f
 - eckit
 - fluid-soundfont
 - fluidr3mono-gm-soundfont
+- libreoffice
 
 See (TODO) to learn about where and how these packages are maintained.
