@@ -4,5 +4,6 @@ Due to GitHub's limitation of single-file size in a repo, we will maintain the f
 - fluid-soundfont
 - fluidr3mono-gm-soundfont
 - libreoffice
+- libkkc-data
 
 See (TODO) to learn about where and how these packages are maintained.
