@@ -5,7 +5,7 @@
 ### 技术总览
 - [[DDE 技术总览|DDE-Technology-Overview]]
 - [DDE Dock 插件开发指南](https://github.com/linuxdeepin/dde-dock/blob/master/plugins/plugin-guide/plugins-developer-guide.md)
-- [DTK 在线文档](http://linuxdeepin.github.io/dtk-docs)
+- [DTK 在线文档](https://linuxdeepin.github.io/dtk/README.zh_CN)
 - [深度文件管理器在线文档](https://linuxdeepin.github.io/dde-file-manager/index-zh.html)
 
 ### 工作流程
