@@ -26,7 +26,7 @@ deepin-community 下的软件包由认领对应软件包的维护者或 SIG 展�
 
 维护者通过更新 `debian/changelog` 的形式来标识软件包新版本的迭代。包含 `debian/changelog` 更新的 Pull Request 在合入后，会触发对应仓库自动打 tag。
 
-需要注意的是，所有 deepin-community 组织下的软件包维护仓库的变动都只会存在于 unstable 仓库之中，若希望软件包流向 testing 以及 stable 仓库以便最终用户可以在稳定仓库中使用对应的软件包的话，还需要进行软件包的集成申请。
+需要注意的是，所有 deepin-community 组织下的软件包维护仓库的变动都只会存在于 develop 和 unstable 仓库之中，若希望软件包流向 testing 以及 stable 仓库以便最终用户可以在稳定仓库中使用对应的软件包的话，还需要进行软件包的集成申请。
 
 大致而言，申请方式为：发起 PR，按照对应格式编辑 [deepin-community/Repository-Integration](https://github.com/deepin-community/Repository-Integration) 仓库下的 [integration.yml](https://github.com/deepin-community/Repository-Integration/blob/master/integration.yml) 添加要集成的仓库的相关信息，并等待生成一个对应的集成测试流程 issue。Issue 生成后，在 issue 内补充可供测试人员留意的测试建议即可（若没有测试建议则需要大致描述为什么不需要测试）。最终，会由集成相关的人员进行处理，并通过 label 标记相关状态（相关 PR 不会合入，以 label 状态为准）。
 
