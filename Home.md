@@ -17,6 +17,7 @@ Deepin 开发者中心基于 Github 构建，包括
 - [[问题反馈指南]]
 - [[Commit 提交信息规范]]
 - [[C++ 项目文档编写手册|CPP-Project-Documentation-Handbook-zh_CN]]
+- [[成为软件包维护者|Become-a-Package-Maintainer-(zh_CN)]] （如何提交新软件包/维护现有软件包）
 
 **工作流程**
 
