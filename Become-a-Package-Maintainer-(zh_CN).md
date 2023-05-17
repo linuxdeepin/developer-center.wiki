@@ -6,7 +6,7 @@
 
 ## 维护方式概述
 
-deepin v23 起，来自上游的软件包的维护过场发生于 GitHub 的 [deepin-community](https://github.com/deepin-community) 组织下对应的软件包仓库。例如，软件包 `ncdu` 即对应 [deepin-community/ncdu](https://github.com/deepin-community) 仓库。
+deepin v23 起，来自上游的软件包的维护过程发生于 GitHub 的 [deepin-community](https://github.com/deepin-community) 组织下对应的软件包仓库。例如，软件包 `ncdu` 即对应 [deepin-community/ncdu](https://github.com/deepin-community) 仓库。
 
 软件包基于 dpkg 进行打包构建，维护者需要通过发起 Pull Request 的形式，在对应的仓库中更新相应源码、打包配置（即 `debian` 目录下的配置）以及 patch（仅针对 quilt 类型的软件包，仅在需要时提供。位于 `debian/patches`）。
 
