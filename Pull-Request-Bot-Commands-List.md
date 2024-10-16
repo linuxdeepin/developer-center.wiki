@@ -6,6 +6,9 @@ Command              | Explain                                | 说明
 `/review @username`  | Add @username to reviewer              | 添加 @username 为代码评审人员
 `/merge`             | Merge PR if meed all merge requirement | 在满足所有合并要求时，执行合并
 `/+1` or `/approve`  | Add a approve label (maintainer-only)  | 添加一个 approve 标签
+`/topic topicname`   | Create a "topic" scope for integration | 添加一个供集成所用的 "topic"
+`/integr-topic topicname` | Submit an integration to "topicname" | 发起到 "topicname" 的集成
+`/integrate`         | Submit a self-contained standalone integration | 发起一个独立的集成
 
 `/check jobname` Usage | `/check jobname` 用法
 -----------------------|----------------------
