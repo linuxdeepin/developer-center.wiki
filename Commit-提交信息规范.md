@@ -34,9 +34,8 @@ Log: 填写面向于产品的总结性内容，用于生成更新日志
 
 ```
 Log: 填写面向于产品的总结性内容，用于生成更新日志（必填）
-Bug: 内部开发人员适用，填写修复的缺陷链接
-Issue: 填写对应的 GitHub Issue 信息
-Task: 内部开发人员适用，填写相关任务链接
+PMS: 内部开发人员适用，填写修复的缺陷链接（例如 BUG-123456 或 TASK-123456）
+Issue: 填写对应的 GitHub Issue 信息，可贴 Issue 的完整链接，或者使用短格式（例如 linuxdeepin/developer-center#123）
 Influence: 此提交会造成的影响
 ```
 
@@ -52,7 +51,7 @@ feat: 支持无标题、窗口圆角、系统菜单
 窗口圆角、系统菜单兼容旧借口，新增无标题栏的适配
 
 Log: 支持无标题、窗口圆角、系统菜单
-Task: https://pms.uniontech.com/zentao/task-view-93008.html
+PMS: TASK-93008
 Influence: 所有dtk应用的标题栏、窗口圆角
 ```
 
